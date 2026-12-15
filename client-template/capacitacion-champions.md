@@ -1,8 +1,10 @@
 # Capacitación y AI Companion Guide: <cliente>
 
-Ruta propuesta después del diagnóstico del [área](diagnostico-area.md) y del [champion](diagnostico-champion.md), y de la preparación del [piloto](propuesta-piloto.md). Participantes, frecuencia y fechas: <acordados o pendientes>. Seis sesiones de 75 minutos suman 7 horas y 30 minutos de formación; el diagnóstico se acuerda y registra por separado.
+Ruta propuesta después del diagnóstico del [área](diagnostico-area.md) y del [champion](diagnostico-champion.md), y de la [implementación verificada](implementacion.md) del [piloto](propuesta-piloto.md). Participantes, frecuencia y fechas: <acordados o pendientes>. Seis sesiones de 75 minutos suman 7 horas y 30 minutos de formación; el diagnóstico se acuerda y registra por separado.
 
 Cada persona usa un mismo proceso. Entre sesiones realiza una práctica acotada de 15 a 30 minutos estimados; si el proceso toma más, se elige un paso. El facilitador revisa el resultado y propone el siguiente paso según lo que la persona puede hacer.
+
+En la primera práctica, la persona pide una tarea y luego responde a una excepción iniciada por el agente o simulada por el facilitador. Debe poder identificar el límite de sus permisos y pedir ayuda. Cierre con una pregunta que quiera explorar en sus herramientas autorizadas. Directio evalúa e implementa los cambios técnicos.
 
 ## Sesiones
 
