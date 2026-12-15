@@ -1,8 +1,10 @@
 # Training and AI Companion Guide: <client>
 
-Proposed route after the [area](diagnostico-area.en.md) and [champion](diagnostico-champion.en.md) diagnostics and [pilot](propuesta-piloto.en.md) preparation. Participants, frequency and dates: <agreed or pending>. Six 75-minute sessions total 7 hours and 30 minutes of training; diagnostic effort is agreed and recorded separately.
+Proposed route after the [area](diagnostico-area.en.md) and [champion](diagnostico-champion.en.md) diagnostics and [verified deployment](implementacion.en.md) of the [pilot](propuesta-piloto.en.md). Participants, frequency and dates: <agreed or pending>. Six 75-minute sessions total 7 hours and 30 minutes of training; diagnostic effort is agreed and recorded separately.
 
 Each person uses the same process throughout. Between sessions they perform a bounded practice estimated at 15 to 30 minutes; choose a smaller step if the process takes longer. The facilitator reviews the output and proposes the next step based on what the person can do.
+
+In the first practice the person requests a task and then responds to an exception raised by the agent or simulated by the facilitator. They should be able to identify permission limits and ask for help. Close with a question to explore in their approved tools. Directio evaluates and implements technical changes.
 
 ## Sessions
 

@@ -6,9 +6,10 @@ Lo que está en curso ahora. Lo actualiza el PR que lo cambia.
 _(nada)_
 
 ## En verificación
-- #12: mapa visual obligatorio en diagnósticos de área y champion, intervención de IA, revisión humana y marcas [C]/[I]/[P]. Revisión independiente y CI; merge pendiente de una persona.
+- #16: implementación verificada antes de capacitar y delegación en ambos sentidos. Pendiente de revisión y aprobación humana.
 
 ## Entregado
+- #12: mapas visuales y revisión humana incorporados mediante PR #13.
 - #10: diagnóstico por área y champion, capacitación y Companion Guide incorporados mediante PR #11 el 16 de noviembre de 2026.
 
 ## Necesita a una persona

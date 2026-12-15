@@ -40,8 +40,8 @@ Indicative sequence to agree on, not committed dates. Record the prior diagnosti
 
 | Week | What happens | What the client sees |
 |---|---|---|
-| 1 | Baseline and setup in their account | |
-| 2–3 | Real use with daily review | |
+| 1 | Directio sets up and verifies the task with synthetic data | [Deployment record](implementacion.en.md) and evidence |
+| 2–3 | Train after deployment checks. Use real data only with approval, otherwise practice on synthetic data | Daily exception review |
 | 4 | Measurement and decision | Result against the baseline |
 
 ## What we need from the client

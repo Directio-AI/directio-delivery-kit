@@ -40,8 +40,8 @@ Secuencia orientativa para acordar; no son fechas comprometidas. El diagnóstico
 
 | Semana | Qué pasa | Qué ve el cliente |
 |---|---|---|
-| 1 | Línea base y configuración en su cuenta | |
-| 2–3 | Uso real con revisión diaria | |
+| 1 | Directio configura y verifica la tarea con datos sintéticos | [Ficha de implementación](implementacion.md) y evidencia |
+| 2–3 | Capacitación tras verificar la instalación. Uso real solo con aprobación, en su defecto práctica sintética | Revisión diaria de excepciones |
 | 4 | Medición y decisión | Resultado contra la línea base |
 
 ## Qué necesitamos del cliente

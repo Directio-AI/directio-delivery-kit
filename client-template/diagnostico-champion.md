@@ -41,6 +41,7 @@ Antes de la [capacitación](capacitacion-champions.md), el facilitador verifica:
 
 - [ ] Área de referencia vigente, champion y revisor identificados, y mapa inicial revisado por el dueño.
 - [ ] As is y propuesta con IA visibles, revisión humana y excepciones dibujadas; marcas, fuentes, versión editable y exportación verificadas según mapa-proceso.md.
+- [ ] [Implementación](implementacion.md) verificada por Directio y el responsable en el entorno de práctica.
 - [ ] Piloto acotado y primera práctica con insumos permitidos, criterios de aceptación y respuestas esperadas.
 - [ ] Línea base medida o plan para medir con volumen y alcance comparables; pendientes con responsable.
 - [ ] Primera plantilla sin datos y apoyo preparados en [adopcion.md](adopcion.md).

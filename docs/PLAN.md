@@ -1,10 +1,12 @@
 # Plan
 
-_Última actualización: 2026-11-17_
+_Última actualización: 2026-12-15_
 
 ## Propósito
 
-Construir un kit que le permita a Directio implementar IA en los procesos de sus clientes siempre de la misma forma: diagnóstico, mapa del proceso, especificación, construcción, verificación y operación. Cualquier agente de programación puede hacer la construcción porque las reglas viven en el repositorio y en CI.
+Construir un kit que le permita a Directio implementar IA en los procesos de sus clientes siempre de la misma forma: diagnóstico, mapa del proceso, especificación, construcción, despliegue verificado, capacitación práctica y mejora continua. Cualquier agente de programación puede hacer la construcción porque las reglas viven en el repositorio y en CI.
+
+Directio implementa la solución. El equipo aprende sobre una versión funcional, con datos sintéticos mientras falten permisos. Ver [la ruta para cada cliente](../client-template/README.md).
 
 ## Fase actual: cimientos
 
@@ -19,7 +21,7 @@ Objetivo: que el repositorio pueda recibir trabajo de forma segura antes de empe
 - [ ] Prompts de cada rol en `agents/`
 - [x] Plantilla de espacio de cliente y script para crear clientes nuevos (PR #9)
 - [x] Diagnóstico por área y champion conectado con capacitación y Companion Guide (#10, incorporado en PR #11)
-- [ ] Diagramas as is/con IA y revisión humana como parte de cada diagnóstico (#12, en revisión)
+- [x] Diagramas as is/con IA y revisión humana como parte de cada diagnóstico (#12, PR #13)
 - [ ] Configuración del repositorio aplicada (ver ADR 0001; parte depende del plan de GitHub)
 
 ## Siguiente fase: primer cliente

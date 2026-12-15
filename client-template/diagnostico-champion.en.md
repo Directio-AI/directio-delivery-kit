@@ -41,6 +41,7 @@ Before [training](capacitacion-champions.en.md), the facilitator checks:
 
 - [ ] Current area reference, identified champion and reviewer, and initial map reviewed by its owner.
 - [ ] Visible as is and AI proposal, human review and exceptions drawn; marks, sources, editable version and export verified per mapa-proceso.md.
+- [ ] [Deployment](implementacion.en.md) verified by Directio and the owner in the practice environment.
 - [ ] Bounded pilot and first practice with permitted inputs, acceptance criteria and expected answers.
 - [ ] Measured baseline or a plan to measure with comparable volume and scope; owners for pending items.
 - [ ] First data-free template and support prepared in [adopcion.md](adopcion.en.md).
